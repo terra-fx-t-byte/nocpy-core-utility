@@ -1,4 +1,4 @@
-CC = /home/mfxt/Документы/c_compiler_amd/aocc-compiler-5.1.0/bin/clang
+CC = clang
 CFLAGS = -Wall -Wextra -O2 -I./source
 BUILDDIR = builddir
 EXECDIR = executable
